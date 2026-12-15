@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美女胱得只剩皮肤_数字艺术创作品牌_视觉审美与光感设计</title>
+<meta name="description" content="美女胱得只剩皮肤数字艺术品牌，专注光感美学与人物视觉创作，提供角色造型、光影渲染、审美解读与共创服务。">
+<meta name="keywords" content="美女胱得只剩皮肤,数字艺术,光感设计,人物视觉,审美创作">
+<meta name="author" content="光感视觉工作室">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "美女胱得只剩皮肤",
+  "description": "专注光感美学与人物视觉创作的数字艺术品牌",
+  "url": "https://example.com",
+  "foundingDate": "2019-05-20",
+  "location": {
+    "@type": "Place",
+    "name": "杭州"
+  },
+  "sameAs": [
+    "https://example.com/weibo",
+    "https://example.com/behance"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#7c5cff;
+  --brand-dark:#513ac2;
+  --brand-light:#b8a7ff;
+  --accent:#ff7a9c;
+  --ink:#1c1a2b;
+  --ink-soft:#4a4660;
+  --line:#e5e2f2;
+  --bg:#f6f4fd;
+  --bg-alt:#ffffff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(60,45,130,.10);
+  --shadow-hover:0 20px 48px rgba(60,45,130,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-size:.62rem;display:block;color:var(--ink-soft);-webkit-text-fill-color:var(--ink-soft);font-weight:500;letter-spacing:.16em;}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;align-items:center;justify-content:center;
+  flex-direction:column;gap:5px;
+}
+.nav-toggle .bar{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.nav{display:flex;align-items:center;gap:1.4rem;}
+.nav a{
+  font-size:.92rem;font-weight:600;color:var(--ink-soft);
+  position:relative;padding:.3rem 0;transition:color .2s;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  transition:width .28s ease;border-radius:2px;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-dark);}
+.nav a:hover::after,.nav a:focus-visible::after{width:100%;}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:4px;}
+
+/* hero */
+.hero{
+  position:relative;padding:5rem 0 4rem;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(124,92,255,.24),transparent 62%),
+    radial-gradient(700px 380px at 6% 108%,rgba(255,122,156,.20),transparent 60%),
+    linear-gradient(160deg,#fbfaff 0%,#f0ecff 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:3rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-dark);background:rgba(124,92,255,.12);
+  padding:.4rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.28;margin:0 0 1.1rem;
+  letter-spacing:-.01em;font-weight:800;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{font-size:1.03rem;color:var(--ink-soft);max-width:34em;margin:0 0 1.8rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.85rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.6rem;border-radius:999px;font-size:.94rem;font-weight:700;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{
+  background:linear-gradient(120deg,var(--brand),var(--accent));color:#fff;
+  box-shadow:0 10px 26px rgba(124,92,255,.34);
+}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 16px 34px rgba(124,92,255,.42);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn:focus-visible{outline:3px solid var(--brand-light);outline-offset:3px;}
+
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-1.2rem;
+  background:#fff;border-radius:16px;padding:.8rem 1.1rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.7rem;border:1px solid var(--line);
+}
+.hero-badge strong{font-size:1.15rem;color:var(--brand-dark);}
+.hero-badge small{display:block;font-size:.72rem;color:var(--ink-soft);line-height:1.4;}
+.pulse{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-light),var(--brand));
+  position:relative;flex:none;
+}
+.pulse::after{
+  content:"";position:absolute;inset:-6px;border-radius:50%;
+  border:2px solid rgba(124,92,255,.35);animation:pulse 2.4s ease-out infinite;
+}
+@keyframes pulse{0%{transform:scale(.85);opacity:.9;}100%{transform:scale(1.35);opacity:0;}}
+
+/* section base */
+section{padding:4.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:2.2rem;}
+.section-tag{
+  font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.5rem;display:block;
+}
+h2{font-size:clamp(1.5rem,3.1vw,2.15rem);line-height:1.35;margin:0 0 .7rem;font-weight:800;letter-spacing:-.01em;}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:750;}
+p{margin:0 0 1rem;}
+.muted{color:var(--ink-soft);}
+
+/* about strip */
+.strip{
+  background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.stat{
+  background:linear-gradient(160deg,#fff,#f7f5ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem;text-align:center;transition:transform .25s,box-shadow .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+
+/* filter + search */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;}
+.chip{
+  padding:.5rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.86rem;font-weight:600;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:linear-gradient(120deg,var(--brand),var(--accent));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(124,92,255,.28);}
+.chip:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.42rem .42rem .42rem 1rem;min-width:min(100%,260px);
+}
+.search-box input{
+  border:0;outline:0;font-size:.9rem;background:transparent;flex:1;min-width:0;color:var(--ink);
+}
+.search-box input::placeholder{color:#a29dbb;}
+.search-box button{
+  border:0;border-radius:999px;padding:.5rem 1rem;font-size:.82rem;font-weight:700;
+  background:var(--brand);color:#fff;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-box:focus-within{border-color:var(--brand-light);box-shadow:0 0 0 4px rgba(124,92,255,.12);}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light);}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#efeaff;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;left:.75rem;top:.75rem;
+  background:rgba(28,26,43,.72);color:#fff;font-size:.72rem;font-weight:700;
+  padding:.28rem .7rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body p{font-size:.89rem;color:var(--ink-soft);margin-bottom:1rem;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;}
+.meta{font-size:.78rem;color:#8b86a6;}
+.actions{display:flex;gap:.5rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .72rem;font-size:.78rem;font-weight:600;color:var(--ink-soft);transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.icon-btn.liked{background:#ffe9f0;color:#d63a6a;border-color:#ffc6d8;}
+.icon-btn.saved{background:#ece7ff;color:var(--brand-dark);border-color:var(--brand-light);}
+.icon-btn:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+.empty{
+  grid-column:1/-1;text-align:center;padding:3rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:#fff;
+}
+
+/* editorial split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+.split img{border-radius:22px;box-shadow:var(--shadow);}
+.split.reverse .split-media{order:2;}
+.feature-list{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.8rem;}
+.feature-list li{
+  display:flex;gap:.75rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft);
+}
+.feature-list li::before{
+  content:"◆";color:var(--brand);font-size:.7rem;line-height:2.2;flex:none;
+}
+
+/* process */
+.process{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem;position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:var(--brand-light);display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.86rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;
+  transition:box-shadow .25s,border-color .25s;
+}
+details[open]{border-color:var(--brand-light);box-shadow:var(--shadow);}
+details summary{
+  cursor:pointer;list-style:none;padding:1rem 0;font-weight:700;font-size:.97rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{
+  content:"+";font-size:1.3rem;font-weight:400;color:var(--brand);
+  transition:transform .25s;flex:none;line-height:1;
+}
+details[open] summary::after{transform:rotate(45deg);}
+details .faq-body{padding:0 0 1.1rem;color:var(--ink-soft);font-size:.9rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(130deg,#241c4d,#4a34a8 55%,#8f5bd8);
+  color:#fff;border-radius:26px;padding:3rem 2rem;text-align:center;
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,156,.42),transparent 68%);
+  right:-90px;top:-110px;
+}
+.cta h2{color:#fff;position:relative;}
+.cta p{color:rgba(255,255,255,.82);max-width:40rem;margin:0 auto 1.7rem;position:relative;}
+.cta .btn-row{justify-content:center;position:relative;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.36);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);}
+
+/* footer */
+.site-footer{background:#1c1a2b;color:#c8c3dd;padding:3.2rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;font-weight:700;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.86rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline;}
+.footer-brand p{font-size:.86rem;color:#9d97b8;max-width:22rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;
+  font-size:.8rem;color:#8a84a6;
+}
+.socials{display:flex;gap:.6rem;}
+.socials a{
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.08);font-size:.8rem;transition:.2s;
+}
+.socials a:hover{background:var(--brand);color:#fff;transform:translateY(-2px);}
+
+/* modal, toast, top */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,16,40,.55);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-backdrop.open{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.8rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.9rem;color:var(--ink-soft);}
+.modal-close{
+  float:right;border:0;background:#f2effc;border-radius:50%;width:34px;height:34px;
+  font-size:1rem;color:var(--ink-soft);line-height:1;
+}
+.modal-close:hover{background:var(--brand-light);color:#fff;}
+.field{display:grid;gap:.35rem;margin-bottom:.9rem;}
+.field label{font-size:.82rem;font-weight:700;color:var(--ink-soft);}
+.field input,.field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.9rem;
+  font-family:inherit;outline:0;transition:.2s;width:100%;
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(124,92,255,.14);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1a2b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:linear-gradient(120deg,var(--brand),var(--accent));color:#fff;
+  font-size:1.05rem;box-shadow:0 10px 26px rgba(124,92,255,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem;}
+  .hero{padding:3.4rem 0 3rem;}
+  .strip-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.8rem;}
+  .split{gap:2rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 34px rgba(60,45,130,.12);
+    max-height:0;overflow:hidden;transition:max-height .34s ease;
+  }
+  .nav.open{max-height:420px;}
+  .nav a{padding:.95rem 1.4rem;border-bottom:1px solid var(--line);}
+  .nav a::after{display:none;}
+  section{padding:3.2rem 0;}
+  .split{grid-template-columns:1fr;}
+  .split.reverse .split-media{order:0;}
+  .steps{grid-template-columns:1fr;}
+  .tools{flex-direction:column;align-items:stretch;}
+  .search-box{width:100%;}
+  .cta{padding:2.4rem 1.3rem;}
+  .hero-badge{position:static;margin-top:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .strip-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="美女胱得只剩皮肤 首页">
+      美女胱得只剩皮肤
+      <span>LIGHT · SKIN · AESTHETIC</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌简介</a>
+      <a href="#works">创作作品</a>
+      <a href="#craft">光感工艺</a>
+      <a href="#process">协作流程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">加入共创</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">光感美学 · 人物视觉</span>
+        <h1>美女胱得只剩皮肤：让<em>光</em>成为人物唯一的皮肤</h1>
+        <p class="lead">我们相信，人物影像最有张力的部分，从来不是层叠的装饰，而是光线贴着皮肤游走时留下的温度与轮廓。品牌以“美女胱得只剩皮肤”为创作母题，用克制、通透、可被感知的光感语言，重新翻译身体与审美的关系，为品牌、媒体与个人打造具有辨识度的视觉形象。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">浏览创作作品</a>
+          <a class="btn btn-ghost" href="#craft">了解光感工艺</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="光感人物视觉作品：柔和顶光勾勒面部轮廓，呈现通透的皮肤质感" loading="eager" width="900" height="675">
+        <div class="hero-badge">
+          <span class="pulse" aria-hidden="true"></span>
+          <div>
+            <strong>68 组</strong>
+            <small>已交付光感人物视觉方案</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="品牌数据概览">
+    <div class="container strip-grid">
+      <div class="stat"><b>2019</b><span>品牌创立年份</span></div>
+      <div class="stat"><b>68</b><span>光影创作项目</span></div>
+      <div class="stat"><b>12</b><span>合作品牌与媒体</span></div>
+      <div class="stat"><b>4.9</b><span>客户综合满意度</span></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="品牌视觉基调示例：低饱和背景下的侧光人像，强调皮肤与光线的层次关系" loading="lazy" width="800" height="600">
+      </div>
+      <div>
+        <span class="section-tag">Brand Introduction</span>
+        <h2>把人物还原到光里：一个关于皮肤与光的品牌</h2>
+        <p class="muted">“美女胱得只剩皮肤”不是一个停留在字面的修辞，而是一套完整的视觉判断标准。我们希望画面里的身体不被多余的符号遮蔽，皮肤不被过度的调色吞没，光线在皮肤表面形成的渐变、边缘与转折，就是人物最真实的表情。品牌自 2019 年在杭州起步，专注人物影像中的光感设计、肤色校正与轮廓塑造，服务对象包括时尚品牌、内容平台、独立创作者与个人。</p>
+        <p class="muted">在实际创作中，我们坚持三条原则：光先行，肤其次，形最后。先确定光的方向与质感，再校准皮肤的通透度与色温，最后由轮廓收束整幅画面的重心。这套顺序让每一张作品都具备稳定的视觉基准，也让“美女胱得只剩皮肤”这一母题在不同项目中保持连贯的辨识度。</p>
+        <ul class="feature-list">
+          <li>以自然顶光与侧逆光为主，保留皮肤真实的纹理与毛孔细节</li>
+          <li>降低色彩饱和度，让光线的冷暖和皮肤的明暗成为主叙事</li>
+          <li>轮廓收束有度，避免过度修饰带来的塑料感与失真</li>
+          <li>从前期布光到后期交付全程可追溯，保证品牌调性一致</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Selected Works</span>
+        <h2>创作作品：光感人物视觉的六种表达</h2>
+        <p class="muted">以下作品均围绕“美女胱得只剩皮肤”的光感母题展开，覆盖商业提案、品牌形象、个人写真与概念实验四类方向。您可以通过下方标签与搜索框快速筛选感兴趣的项目，点击点赞与收藏标记，把喜欢的作品留在这里。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" role="group" aria-label="作品标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="商业">商业提案</button>
+          <button class="chip" data-filter="品牌">品牌形象</button>
+          <button class="chip" data-filter="写真">个人写真</button>
+          <button class="chip" data-filter="概念">概念实验</button>
+        </div>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only">搜索作品</label>
+          <input type="search" id="workSearch" placeholder="搜索光感、肤色、轮廓…" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="cards" id="workGrid">
+        <article class="card" data-cat="商业">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=80" alt="商业提案作品：暖调侧光打在肩颈皮肤上，形成柔和的光晕过渡" loading="lazy" width="700" height="440">
+            <span class="card-tag">商业</span>
+          </div>
+          <div class="card-body">
+            <h3>暖调肩颈光晕</h3>
+            <p>面向护肤品牌的提案视觉。以 3200K 暖侧光沿肩颈滑落，压缩背景亮度，让皮肤成为画面唯一的发光体，突出“只剩皮肤”的纯净感。</p>
+            <div class="card-foot">
+              <span class="meta">2026 · 品牌提案</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" data-count="128">♥ <span>128</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=700&q=80" alt="品牌形象作品：冷白顶光下的人物面部特写，皮肤通透、轮廓清晰" loading="lazy" width="700" height="440">
+            <span class="card-tag">品牌</span>
+          </div>
+          <div class="card-body">
+            <h3>冷白顶光肖像</h3>
+            <p>为内容平台打造的品牌主视觉。采用高位置冷白柔光，降低阴影对比，让肤色在冷调背景中呈现瓷质般的均匀质地，强化科技与纯净并存的品牌气质。</p>
+            <div class="card-foot">
+              <span class="meta">2026 · 品牌形象</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" data-count="96">♥ <span>96</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="写真">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="个人写真作品：逆光剪影中的人物轮廓，发丝与皮肤边缘透出暖光" loading="lazy" width="700" height="440">
+            <span class="card-tag">写真</span>
+          </div>
+          <div class="card-body">
+            <h3>逆光轮廓写真</h3>
+            <p>个人写真方向的尝试。用强背光把人物压成半剪影，只在发丝与肩线留出一条通透的亮边，让轮廓本身替代表情，传递安静而有力量的审美态度。</p>
+            <div class="card-foot">
+              <span class="meta">2026 · 个人写真</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" data-count="214">♥ <span>214</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="概念">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80" alt="概念实验作品：大面积留白中的人物半身，皮肤受光均匀，背景近乎纯色" loading="lazy" width="700" height="440">
+            <span class="card-tag">概念</span>
+          </div>
+          <div class="card-body">
+            <h3>留白皮肤实验</h3>
+            <p>概念实验系列。把背景压到接近纯色，只保留人物皮肤与光的关系，用大面积留白检验“美女胱得只剩皮肤”这一命题在极简条件下的成立度。</p>
+            <div class="card-foot">
+              <span class="meta">2025 · 概念实验</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" data-count="158">♥ <span>158</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="商业">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="商业提案作品：柔和窗光下的人物三分之二侧脸，皮肤层次细腻" loading="lazy" width="700" height="440">
+            <span class="card-tag">商业</span>
+          </div>
+          <div class="card-body">
+            <h3>窗光侧颜提案</h3>
+            <p>模拟自然窗光的商业人像。利用窗框形成的软阴影切割面部，让鼻梁、颧骨与下颌的高光自然衔接，皮肤细节完整保留，适合生活方式类品牌使用。</p>
+            <div class="card-foot">
+              <span class="meta">2025 · 品牌提案</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" data-count="77">♥ <span>77</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?auto=format&fit=crop&w=700&q=80" alt="品牌形象作品：低饱和绿色背景下的人物，皮肤受光均匀，边缘带冷调反光" loading="lazy" width="700" height="440">
+            <span class="card-tag">品牌</span>
+          </div>
+          <div class="card-body">
+            <h3>低饱和绿调形象</h3>
+            <p>为可持续主题品牌设计的视觉形象。以灰绿背景承托肤色，边缘补一层冷调反光，让皮肤在低饱和环境中保持干净的明度，呼应自然与克制的品牌主张。</p>
+            <div class="card-foot">
+              <span class="meta">2025 · 品牌形象</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" data-count="143">♥ <span>143</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的作品，试试“光感”“肤色”或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="container split reverse">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80" alt="光感工艺现场：柔光箱与反光板围绕人物布光，控制皮肤表面的明暗过渡" loading="lazy" width="800" height="600">
+      </div>
+      <div>
+        <span class="section-tag">Lighting Craft</span>
+        <h2>光感工艺：四个决定皮肤质地的关键动作</h2>
+        <p class="muted">在“美女胱得只剩皮肤”的创作体系里，技术不是炫技，而是为了让皮肤看起来像没有被处理过。我们把每一次拍摄拆解为四个可控动作，每个动作都有明确的判断标准与检查方式，确保最终交付的画面既通透又真实。</p>
+        <h3>一、光源的位置高于人物</h3>
+        <p class="muted">顶光能够在额头、鼻梁与颧骨形成自然的高光带，把面部的立体结构交给光线去解释，而不是交给修饰。我们通常将主光抬高至人物视线以上 30 至 45 度，再以柔光箱收边，避免出现生硬的明暗分界。</p>
+        <h3>二、阴影浓度只保留两级</h3>
+        <p class="muted">过深的阴影会吞掉皮肤纹理，过浅又会失去体积。我们习惯把面部明暗压缩在两个等级之内，让颈部与锁骨的过渡保持连续，皮肤的层次因此变得干净可读。</p>
+        <h3>三、肤色校准以中性灰为基准</h3>
+        <p class="muted">后期阶段，白平衡不追求讨喜的暖调，而以中性灰卡作为参照，让肤色回到真实区间，再依据光线的冷暖做轻微偏移。这样处理后的皮肤既不会发灰，也不会偏橙，能够适配不同的品牌背景。</p>
+        <h3>四、纹理保留优先于平滑</h3>
+        <p class="muted">我们刻意保留毛孔与细微颗粒，因为它们正是皮肤区别于塑料与瓷器的证据。修饰只用于清理干扰注意力的瑕疵，不改变皮肤本身的质感节奏，这也是“只剩皮肤”仍然具备说服力的原因。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Process</span>
+        <h2>协作流程：从需求沟通到成品交付</h2>
+        <p class="muted">我们与品牌方、编辑团队和个人客户采用同一套四步流程，让光感创作可以预期、可以复制，也便于在多批次项目中维持一致的视觉标准。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求与光感定位</h3>
+          <p>沟通使用场景、品牌调性与人物特征，确定本次创作的光向、色温区间与明暗配比，形成一页可执行的视觉定位说明。</p>
+        </div>
+        <div class="step">
+          <h3>布光测试与肤色校准</h3>
+          <p>现场完成两至三轮布光测试，拍摄样片对照中性灰基准校准肤色，确认皮肤通透度与轮廓收束强度后再进入正式拍摄。</p>
+        </div>
+        <div class="step">
+          <h3>正式拍摄与素材整理</h3>
+          <p>按既定方案拍摄多组素材，同步记录布光参数与色温数据，便于后期过程中复现同一套光感条件，避免风格漂移。</p>
+        </div>
+        <div class="step">
+          <h3>后期交付与复用建议</h3>
+          <p>完成粗修、精修与多尺寸导出，附上简短的复用说明，帮助品牌方在后续物料中延续同样的光感语言与肤色基准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>常见问答：关于光感人物视觉的疑问</h2>
+        <p class="muted">整理客户与创作者最常提出的问题，帮助您在合作开始之前就对创作方式、周期与交付标准有清晰的认识。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>“美女胱得只剩皮肤”这一主题具体指什么？</summary>
+          <div class="faq-body">它描述的是一种创作取向：让人物画面尽可能剥离装饰性元素，把注意力集中到光线与皮肤之间的关系上。皮肤不再只是被修图的表面，而是承载光的方向、温度与轮廓的主体。因此它在实际执行中表现为低饱和、少道具、强光感、重纹理的处理方式。</div>
+        </details>
+        <details>
+          <summary>一套光感人物视觉的创作周期通常需要多久？</summary>
+          <div class="faq-body">常规商业提案从需求沟通到成品交付约需 10 至 15 个工作日，其中布光测试与肤色校准占 2 至 3 天，正式拍摄 1 天，后期精修与多尺寸导出约 5 至 7 天。如果涉及多个造型或多个场景，周期会按组数等比延长，具体排期会在启动前确认。</div>
+        </details>
+        <details>
+          <summary>后期可以把皮肤处理得更平滑一些吗？</summary>
+          <div class="faq-body">可以在合理范围内调整，但我们建议保留毛孔与细微颗粒。皮肤质感是光感创作成立的基础，过度平滑会让皮肤失去光线落点，画面会变得扁平。如果客户有特殊需求，我们会在样片阶段提供两种处理强度的对比样张，由客户选择更合适的版本。</div>
+        </details>
+        <details>
+          <summary>是否接受个人客片与独立创作者合作？</summary>
+          <div class="faq-body">接受。个人写真与独立创作者实验项目是我们重要的创作来源，尤其在概念实验方向，我们愿意用更宽松的方式探索光感边界。个人项目通常按单组计费，并可根据实际需求调整布光复杂度与后期深度，具体方案在沟通需求后给出。</div>
+        </details>
+        <details>
+          <summary>交付文件包含哪些内容？</summary>
+          <div class="faq-body">标准交付包含精选成片的高精度 TIFF 与 JPG 两个版本、用于社交媒体与电商的多尺寸导出文件，以及本次拍摄的布光参数与色温记录。所有文件按场景分类命名，便于后续检索与复用。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>加入共创：让光成为下一个画面主角</h2>
+        <p>无论您正在筹备品牌形象、内容专题，还是想为自己的写真寻找一种更干净的表达方式，都欢迎与我们聊聊光与皮肤的可能性。我们会根据您的需求提供一份简明可行的创作建议。</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" type="button" id="openSubmit">提交创作需求</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>美女胱得只剩皮肤</h4>
+        <p>专注光感美学与人物视觉创作，以克制的光线语言，还原皮肤最真实的质感与轮廓。</p>
+        <div class="socials" style="margin-top:1rem">
+          <a href="#top" aria-label="微博">微</a>
+          <a href="#top" aria-label="小红书">红</a>
+          <a href="#top" aria-label="Behance">Be</a>
+        </div>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#works">品牌视觉提案</a></li>
+          <li><a href="#works">人物光感写真</a></li>
+          <li><a href="#craft">肤色校准后期</a></li>
+          <li><a href="#works">概念实验项目</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#craft">光感工艺</a></li>
+          <li><a href="#process">协作流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>合作邮箱：hello@lightskin-studio.cn</li>
+          <li>工作室地址：杭州市西湖区光感创意园</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li><a href="#contact">提交创作需求</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美女胱得只剩皮肤 · 光感视觉工作室 保留所有权利</span>
+      <span>以光为肤 · 以肤为形</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交创作需求</h3>
+    <p>请简述您的项目背景与预期，我们会在两个工作日内回复光感方案建议。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="cName">称呼</label>
+        <input id="cName" type="text" placeholder="您的姓名或品牌名" required>
+      </div>
+      <div class="field">
+        <label for="cType">项目类型</label>
+        <input id="cType" type="text" placeholder="如：品牌形象、个人写真、概念实验">
+      </div>
+      <div class="field">
+        <label for="cNote">需求说明</label>
+        <textarea id="cNote" rows="3" placeholder="希望的光感方向、使用场景与时间安排"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%">发送需求</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('workSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    showToast(q ? '已按“' + q + '”筛选作品' : '已显示全部作品');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已为这件光感作品点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，可在创作讨论时引用' : '已取消收藏');
+    });
+  });
+
+  /* 提交需求弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ modal.classList.add('open'); document.getElementById('cName').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('需求已发送，我们会尽快回复');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
